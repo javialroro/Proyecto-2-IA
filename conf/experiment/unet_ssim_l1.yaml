@@ -1,0 +1,8 @@
+# @package _global_
+defaults:
+  - /model: unet_ae
+  - /loss: ssim_l1
+
+
+experiment_name: "unet_ae_ssim_l1"
+
